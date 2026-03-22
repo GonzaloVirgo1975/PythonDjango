@@ -1,0 +1,7 @@
+var1 =10
+var2 = 1
+if (var1 == var2):
+    print("uno ")
+if (var1 != var2):
+        print("distinto")
+print ("fin")
